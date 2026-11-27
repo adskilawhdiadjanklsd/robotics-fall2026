@@ -38,6 +38,14 @@ Terminal alternative, from the Lab 9 folder using the guide's Python: `python sc
 5. Mission 3 compares three prompts on the same 13 by 9 warehouse maze. The model chooses UP, DOWN, LEFT, RIGHT or STOP one step at a time. Automatic checks block walls and restrict the following choice to a free neighboring direction or STOP. Students write and run a fourth prompt, compare paths and endings, then answer one question. Every run starts from the same map and position.
 6. One technical synthesis integrates the missions. The separate individual reflection uses the standard course prompts and 1 to 300 word limit.
 
+## Recovering a missing answer or a locked mission
+
+Answers and prompt text are saved independently of page widgets. Starting a robot experiment does not change an earlier mission's writing. A deliberate edit still requires checking and saving that mission again. The guide explains which answer, selected run, or experiment specification changed.
+
+If an older version left a written answer blank, reopening the updated guide recovers missing writing from checked evidence. Nonblank drafts and deliberately cleared answers are preserved. The locked page also offers Recover missing checked answers. Unchanged model runs need not be repeated just to restore writing. The checked answer is in `student_submission/mission_2/analysis.md`, and the complete checked record is in `mission_2/evidence_v2.json`.
+
+Preserve the whole submission folder before updating. Autosave retains a readable backup and archives previous nonblank responses when they are cleared. Download or copy your submission backup before investigating a problem. Never reset or delete student work as a troubleshooting step.
+
 ## Evidence provenance
 
 - Mission 1 uses `HuggingFaceTB/SmolLM2-360M-Instruct`. Mission 2 uses `HuggingFaceTB/SmolVLM-500M-Instruct`. Exact revisions are pinned in `lab/local_config.py`, and both model cards specify Apache 2.0 licensing.
@@ -60,6 +68,12 @@ Restarting restores answers and evidence, then requests a fresh preflight before
 Finalization writes one complete ZIP and a SHA-256 manifest. Inspect the files, keep a backup, commit and push `week10_foundation_models/student_submission/`, then submit the commit link. Student evidence is not gitignored.
 
 Cancelled, empty or failed generations do not satisfy trial requirements. Incorrect but successfully generated answers do count, since evaluating their limitations is part of the experiment. The UI shows progress and permits cancellation. Loaded models stay available in local worker processes until idle shutdown.
+
+Mission 3 makes 50 separate local model calls for each prompt. Its progress display shows completed actions and a remaining-time estimate based on recent actions. A progressing run can continue beyond five minutes. Only the cancellation control marks a new run as student-cancelled. A single model generation retains its three-minute timeout and reports that failure as a timeout.
+
+The robot worker reuses the model's calculation for exactly matching input-prefix tokens between steps. Every action still comes from a new local inference on the current state. The saved evidence includes the exact input and the number of reused prefix tokens.
+
+After updating from a version that reported unexpected cancellations, restart the course container with `docker compose restart course-ros`, then launch Lab 9 again using the course launcher. This stops old worker processes while retaining the container's installed models and the repository's student submissions. Start a fresh attempt for a cancelled experiment. Earlier completed evidence remains available.
 
 ## Maintainer verification
 

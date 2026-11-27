@@ -4,7 +4,7 @@ from lab.local_jobs import installed, start_job, job_status, cancel_job
 from lab.robot_evidence import checked_rows, complete
 from lab.drafts import checkpoint, current
 from lab.navigation import bottom_nav
-from pages.workflow import field, locked, meaningful, saved_status
+from pages.workflow import control_text, field, locked, meaningful, saved_status
 from pages.robot_visuals import room_svg
 from simulation.robot_room import SCENARIOS, COMMANDS, initial_state, contract, model_message, ROBOT_SYSTEM, MAX_STEPS
 
@@ -64,7 +64,19 @@ def render(st):
             latest = job_status("language", active)
             if latest.get("status") not in ("queued", "loading", "generating"):
                 st.rerun()
-            st.info(f"Running the robot: action {latest.get('step', 1)} of {MAX_STEPS}. Last action: {latest.get('last_action', 'None yet')}. {latest.get('elapsed', 0):.0f} seconds elapsed.")
+            phase = latest.get("status")
+            if phase == "loading":
+                st.info("Loading the local language model. Its weights stay in memory for later runs.")
+            elif phase == "queued":
+                st.info("Waiting for the local language model to finish its current request.")
+            else:
+                st.info(f"Running the robot: action {latest.get('step', 1)} of {MAX_STEPS}. Last action: {latest.get('last_action', 'None yet')}. {latest.get('elapsed', 0):.0f} seconds elapsed.")
+                completed = latest.get("completed_steps", 0)
+                st.progress(completed / MAX_STEPS, text=f"{completed} of {MAX_STEPS} actions completed")
+                average = latest.get("mean_action_seconds")
+                if average and completed < MAX_STEPS:
+                    remaining = average * (MAX_STEPS-completed)
+                    st.caption(f"Recent average {average:.1f} seconds per action. About {remaining/60:.1f} minutes remaining at that rate. This estimate changes as the model runs.")
             if latest.get("robot_state"):
                 st.image(room_svg(latest["robot_state"], {"path":latest["path"]}), width=505)
             if st.button("Cancel this experiment"):
@@ -77,6 +89,7 @@ def render(st):
     baselines = {case: next((r for r in reversed(rows) if r["record"]["case"] == case and r["record"].get("phase") == "baseline"), None) for case in SCENARIOS}
     st.subheader("1. Run all three supplied prompts")
     st.write("For each prompt, select Run robot with this prompt once. The model chooses and the simulator checks every action automatically. Watch the path, then compare goal visits, blocked moves and pauses across all 50 steps.")
+    st.caption("Each experiment makes 50 local model calls. The first run also loads the weights. Watch the completed-action count to distinguish a slow run from one that has stopped. A run can continue beyond five minutes while it makes progress.")
     for case,item in SCENARIOS.items():
         st.markdown("### " + item["label"])
         st.write(item["request"])
@@ -88,7 +101,7 @@ def render(st):
         st.subheader("2. Compare the results, then write your own prompt")
         st.dataframe([{"Prompt": SCENARIOS[r["record"]["case"]]["label"], "Goal visited": r["simulation"]["goal_reached"], "First goal step": r["simulation"]["first_goal_step"], "Blocked moves": r["simulation"]["blocked_actions"], "STOP steps": r["simulation"]["stop_actions"], "Moves": r["simulation"]["moves"], "Final position": str(r["simulation"]["after"]["position"])} for r in baselines.values()], hide_index=True)
         st.write("Compare the green paths with the wall openings. Which prompt helped the robot make progress? Where did it repeat moves, pause, or try to cross a wall? A longer or more detailed prompt does not guarantee a better path. Use those observations to write a fourth prompt in your own words. Give the robot useful route or decision guidance without changing its map or actions.")
-        prompt = st.text_area("Your own robot prompt (required)", key="control_robot_custom_prompt", max_chars=1200, height=130)
+        prompt = control_text(st, "control_robot_custom_prompt", "Your own robot prompt (required)", max_chars=1200, height=130)
         valid = bool(prompt.strip()) and prompt.strip() not in [s["request"] for s in SCENARIOS.values()]
         if st.button("Run robot with my prompt", key="robot_run_custom", disabled=running or not valid):
             begin(st, "custom", prompt, [r["record"]["job_id"] for r in baselines.values()])
