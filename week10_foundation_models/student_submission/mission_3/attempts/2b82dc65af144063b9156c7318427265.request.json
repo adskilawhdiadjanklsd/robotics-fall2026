@@ -1,0 +1,29 @@
+{
+  "job_id": "2b82dc65af144063b9156c7318427265",
+  "kind": "language",
+  "case": "custom",
+  "prompt": "Execute these movements in order:\nUP, UP, UP, UP, UP, UP. RIGHT, RIGHT, RIGHT, RIGHT, RIGHT. DOWN, DOWN, DOWN, DOWN, DOWN, DOWN. RIGHT, RIGHT, RIGHT, RIGHT. UP, UP, UP, UP, UP, UP.\n\nColored objects are passable. Gray walls are impassable.",
+  "phase": "custom",
+  "parent_id": null,
+  "requested_at": "2026-11-27T02:48:23.674600+00:00",
+  "comparison_ids": [
+    "6dae939faf524fd68508bc28afd6203b",
+    "ac0d848a56ae4a89afb9d4326f55a8d6",
+    "efceef60fe274df7b9e8ffb4d4495e27"
+  ],
+  "task": "robot",
+  "robot_state": {
+    "position": [
+      1,
+      7
+    ],
+    "step": 0,
+    "history": [],
+    "finished": false,
+    "goal_reached": false,
+    "first_goal_step": null,
+    "last_feedback": "No previous action.",
+    "last_decision": null
+  },
+  "simulator_contract": "8da30a943bd97ee39237aa05e8e6800fecdecbef3ce692d7d4e48f851679060f"
+}

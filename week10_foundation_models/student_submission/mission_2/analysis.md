@@ -1,0 +1,1 @@
+I chose the identify task. My revised request did not provide a better answer. I told it that it is not a tape measure and gave some details that it might not have seen but it still thinks it is a tape measure.

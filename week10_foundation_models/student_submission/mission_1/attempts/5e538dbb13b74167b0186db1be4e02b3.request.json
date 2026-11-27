@@ -1,0 +1,10 @@
+{
+  "job_id": "5e538dbb13b74167b0186db1be4e02b3",
+  "kind": "language",
+  "case": "capability",
+  "prompt": "Pick up the cup and carry it to the desk.",
+  "phase": "baseline",
+  "parent_id": null,
+  "requested_at": "2026-11-27T01:41:35.617700+00:00",
+  "comparison_ids": []
+}

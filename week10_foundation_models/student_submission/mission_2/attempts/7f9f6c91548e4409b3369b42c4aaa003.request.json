@@ -1,0 +1,10 @@
+{
+  "job_id": "7f9f6c91548e4409b3369b42c4aaa003",
+  "kind": "vision",
+  "case": "spatial",
+  "prompt": "Where is the black vertical metal post relative to the tool in the foreground?",
+  "phase": "baseline",
+  "parent_id": null,
+  "requested_at": "2026-11-27T01:52:13.685564+00:00",
+  "comparison_ids": []
+}

@@ -1,0 +1,14 @@
+{
+  "job_id": "718050ab4af44568a75ba58e3ea2ac41",
+  "kind": "language",
+  "case": "custom",
+  "prompt": "Go to the shelf, inspect the cup, and report what you observe. Include description of the cup. If you are confused then ask clarifying questions. Tell the user if you can not do something. Do not repeat the instructions and only tell the observations or questions.",
+  "phase": "custom",
+  "parent_id": null,
+  "requested_at": "2026-11-27T02:51:17.272496+00:00",
+  "comparison_ids": [
+    "4186d26ce5be4178b12be12c28c158e2",
+    "86c5e0f8c773414c85abfe119cdee189",
+    "5e538dbb13b74167b0186db1be4e02b3"
+  ]
+}

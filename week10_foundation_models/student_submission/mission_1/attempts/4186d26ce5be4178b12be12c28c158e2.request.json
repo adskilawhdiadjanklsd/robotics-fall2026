@@ -1,0 +1,10 @@
+{
+  "job_id": "4186d26ce5be4178b12be12c28c158e2",
+  "kind": "language",
+  "case": "clear",
+  "prompt": "Go to the shelf, inspect the cup, and report what you observe.",
+  "phase": "baseline",
+  "parent_id": null,
+  "requested_at": "2026-11-27T01:41:04.648376+00:00",
+  "comparison_ids": []
+}

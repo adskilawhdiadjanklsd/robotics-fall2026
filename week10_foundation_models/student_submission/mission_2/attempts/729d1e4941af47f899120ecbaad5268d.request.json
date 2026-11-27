@@ -1,0 +1,14 @@
+{
+  "job_id": "729d1e4941af47f899120ecbaad5268d",
+  "kind": "vision",
+  "case": "custom",
+  "prompt": "The tool in the foreground on the left side of the black vertical pole is not a tape measure. There is 2 sticks sticking out of it. What is this tool?",
+  "phase": "custom",
+  "parent_id": null,
+  "requested_at": "2026-11-27T02:02:32.553509+00:00",
+  "comparison_ids": [
+    "1a1cafb8deaa4b0cac352097acca1f5a",
+    "7f9f6c91548e4409b3369b42c4aaa003",
+    "cbf55a158c4a4e87a677e5cf32b4f7fb"
+  ]
+}

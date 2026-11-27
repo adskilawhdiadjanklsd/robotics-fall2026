@@ -1,0 +1,1 @@
+It is repeating the instructions and not saying the observations. I told it to have more descriptions of the cup and it can do it. I also told it to not repeat the instructions and still repeated the instructions.

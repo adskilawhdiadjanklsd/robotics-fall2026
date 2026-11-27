@@ -1,0 +1,10 @@
+{
+  "job_id": "cbf55a158c4a4e87a677e5cf32b4f7fb",
+  "kind": "vision",
+  "case": "purpose",
+  "prompt": "A robot needs the correct tool for its task. Which object in this image should it pick up?",
+  "phase": "baseline",
+  "parent_id": null,
+  "requested_at": "2026-11-27T01:52:20.121343+00:00",
+  "comparison_ids": []
+}

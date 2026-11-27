@@ -1,0 +1,86 @@
+{
+  "stage": "final_submission",
+  "responses": {
+    "m1_analysis": "It is repeating the instructions and not saying the observations. I told it to have more descriptions of the cup and it can do it. I also told it to not repeat the instructions and still repeated the instructions.",
+    "m2_analysis": "I chose the identify task. My revised request did not provide a better answer. I told it that it is not a tape measure and gave some details that it might not have seen but it still thinks it is a tape measure.",
+    "m3_analysis": "I tried multiple prompts and it still does not do what I want it do do. When the first command is to move right sometimes it moves right and sometimes it moves up. I tried giving it the coordinates with the commands and it didn't work and also added the descriptions of what landmarks it should pass through and it didn't work. Then just gave the commands in an order it is suppose to get to the goal and it still didn't work.",
+    "final_synthesis": "The three missions taught me that AI models do not always follow the instructions provided in their prompts. Even when I give the model clear and specific directions, it sometimes ignores them and produces an incorrect result. For Mission 1, I specifically instructed the model not to repeat the instructions, but it still repeated them anyway. This showed me that even simple instructions are not always followed correctly. For Mission 2, I told the model that the tool in the foreground was not a tape measure. However, the model continued to identify it as a tape measure despite my correction. This demonstrated that models can sometimes struggle to correct their assumptions, even when the user provides additional information. For Mission 3, I gave the model the exact commands it needed to execute to navigate the robot to its destination. I provided specific directions and coordinates, but the robot repeatedly ignored parts of the instructions. It continued moving in the wrong direction or stopped before reaching the goal.",
+    "final.course_reflection": "This activity makes me interested in how the AI models work with the robots. I found it interesting to see how robots and AI respond to instructions, but I also realized that they do not always work as expected. Throughout the three missions, I had to change my prompts and try different approaches because the model sometimes ignored my instructions or misunderstood what I was asking. This experience made me more aware of the challenges involved in developing reliable AI systems. "
+  },
+  "student": {
+    "name": "Wei Xi Huang",
+    "email": "24545015"
+  },
+  "tutorial_step": 5,
+  "tutorial_reviewed": 6,
+  "controls": {
+    "control_cleared": [],
+    "control_ground_instruction": "Point to the cup",
+    "control_demo_step": 3,
+    "control_adapt_scenario": "The new robot has a different gripper interface",
+    "control_adapt_choice": "Full fine-tuning",
+    "control_adapt_instruction": "Move the blue cup to the tray",
+    "control_adapt_records": 1,
+    "control_movement_angle": 90,
+    "control_chunk_size": 3,
+    "control_movement_token": 215,
+    "control_chunk_hz": 10,
+    "control_validate_case": "Inspect an ambiguous cup",
+    "control_validate_conf_navigate": 0.9,
+    "control_validate_age_navigate": 4.1,
+    "control_validate_age_inspect": 0.1,
+    "control_validate_conf_inspect": 0.9,
+    "control_validate_conf_stale": 0.9,
+    "control_validate_age_stale": 30.0,
+    "control_validate_conf_ambiguous": 0.9,
+    "control_validate_age_ambiguous": 0.1,
+    "control_live_language_runs": [
+      "4186d26ce5be4178b12be12c28c158e2",
+      "86c5e0f8c773414c85abfe119cdee189",
+      "5e538dbb13b74167b0186db1be4e02b3",
+      "91bd1741ed384831baf50b6b8debb1fb",
+      "718050ab4af44568a75ba58e3ea2ac41"
+    ],
+    "control_live_language_active": "718050ab4af44568a75ba58e3ea2ac41",
+    "control_live_language_custom_prompt": "Go to the shelf, inspect the cup, and report what you observe. Include description of the cup. If you are confused then ask clarifying questions. Tell the user if you can not do something. Do not repeat the instructions and only tell the observations or questions.",
+    "control_live_vision_runs": [
+      "1a1cafb8deaa4b0cac352097acca1f5a",
+      "7f9f6c91548e4409b3369b42c4aaa003",
+      "cbf55a158c4a4e87a677e5cf32b4f7fb",
+      "729d1e4941af47f899120ecbaad5268d"
+    ],
+    "control_live_vision_active": "729d1e4941af47f899120ecbaad5268d",
+    "control_live_vision_custom_prompt": "The tool in the foreground on the left side of the black vertical pole is not a tape measure. There is 2 sticks sticking out of it. What is this tool?",
+    "control_robot_runs": [
+      "6dae939faf524fd68508bc28afd6203b",
+      "ac0d848a56ae4a89afb9d4326f55a8d6",
+      "efceef60fe274df7b9e8ffb4d4495e27",
+      "8cbf479b01be4efda28ec07fa4760bbe",
+      "5e8b602995cd422a9473c772af49ab3a",
+      "2d4aafccf3fe44f6a92c85eb4a64128f",
+      "6a5c7e4f60a148b193fd63d6a2a9ddec",
+      "9f3ed30865bc4d17829c82cf0be57aca",
+      "e5deb2a33126486589ff72b28faf2651",
+      "deb6a4e4d14e42eda3f2f4887c747846",
+      "b24e4048ebef48ecb5399e7ad1df1643",
+      "cc35402aefe940da8f9874d162d19b03",
+      "106da46a06ec4cf68d40d87ed55594e2",
+      "2b82dc65af144063b9156c7318427265"
+    ],
+    "control_robot_active": "2b82dc65af144063b9156c7318427265",
+    "control_robot_custom_prompt": "Execute these movements in order:\nUP, UP, UP, UP, UP, UP. RIGHT, RIGHT, RIGHT, RIGHT, RIGHT. DOWN, DOWN, DOWN, DOWN, DOWN, DOWN. RIGHT, RIGHT, RIGHT, RIGHT. UP, UP, UP, UP, UP, UP.\n\nColored objects are passable. Gray walls are impassable."
+  },
+  "guided_version": 4,
+  "guided_seen": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "response_widgets": [],
+  "response_cleared": [],
+  "control_cleared": [],
+  "version": 2
+}

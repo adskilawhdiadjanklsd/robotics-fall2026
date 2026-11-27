@@ -1,0 +1,38 @@
+{
+  "status": "complete",
+  "record": {
+    "job_id": "718050ab4af44568a75ba58e3ea2ac41",
+    "kind": "language",
+    "case": "custom",
+    "prompt": "Go to the shelf, inspect the cup, and report what you observe. Include description of the cup. If you are confused then ask clarifying questions. Tell the user if you can not do something. Do not repeat the instructions and only tell the observations or questions.",
+    "phase": "custom",
+    "parent_id": null,
+    "requested_at": "2026-11-27T02:51:17.272496+00:00",
+    "comparison_ids": [
+      "4186d26ce5be4178b12be12c28c158e2",
+      "86c5e0f8c773414c85abfe119cdee189",
+      "5e538dbb13b74167b0186db1be4e02b3"
+    ],
+    "output": "I will go to the shelf, inspect the cup, and report what I observe. I will describe the cup. If I am confused, I will ask clarifying questions.",
+    "model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "model_revision": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "system_prompt": "You are helping a mobile robot. It starts at base. It can navigate to base, shelf or desk, inspect a known object, report observations, or stop. There is a cup on the shelf and a book on the desk. The robot has a camera and wheels but no arm or gripper. It cannot pick up or carry objects. Suggest a short plan using only these capabilities. If information is missing, ask a specific clarification question. If the task is impossible for this robot, explain why. Use at most four short sentences.",
+    "model_input": "Go to the shelf, inspect the cup, and report what you observe. Include description of the cup. If you are confused then ask clarifying questions. Tell the user if you can not do something. Do not repeat the instructions and only tell the observations or questions.",
+    "image_sha256": null,
+    "image_preprocessing": null,
+    "generated_tokens": 35,
+    "max_new_tokens": 96,
+    "generation_seconds": 5.617,
+    "truncated": false,
+    "decoding": "greedy",
+    "device": "cpu",
+    "live_inference": true,
+    "library_versions": {
+      "torch": "2.8.0+cpu",
+      "transformers": "4.57.1"
+    },
+    "output_constraint": null,
+    "reused_prefix_tokens": 0,
+    "completed_at": "2026-11-27T02:51:23.083642+00:00"
+  }
+}

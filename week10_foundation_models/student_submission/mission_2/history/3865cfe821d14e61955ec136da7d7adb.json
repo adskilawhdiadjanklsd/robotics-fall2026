@@ -1,0 +1,177 @@
+{
+  "version": 2,
+  "run_id": "3865cfe821d14e61955ec136da7d7adb",
+  "mission": "mission_2",
+  "saved_at": "2026-11-27T02:10:30.095297+00:00",
+  "settings": {
+    "experiment": "local-live-v2",
+    "model": {
+      "id": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "revision": "a7da5b986cb59b408707209984f360a5f4ad7e47"
+    }
+  },
+  "rows": [
+    {
+      "job_id": "1a1cafb8deaa4b0cac352097acca1f5a",
+      "kind": "vision",
+      "case": "identify",
+      "prompt": "What tool is lying in the foreground of this workbench?",
+      "phase": "baseline",
+      "parent_id": null,
+      "requested_at": "2026-11-27T01:49:12.860836+00:00",
+      "comparison_ids": [],
+      "output": "Tape measure.",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "model_revision": "a7da5b986cb59b408707209984f360a5f4ad7e47",
+      "system_prompt": "",
+      "model_input": "What tool is lying in the foreground of this workbench?",
+      "image_sha256": "0c0e4365ce25ec9f22daf3bd4d95883bddd9782289ec17fdb7d2b7c4e8b280ff",
+      "image_preprocessing": {
+        "longest_edge": 512,
+        "image_splitting": false
+      },
+      "generated_tokens": 4,
+      "max_new_tokens": 80,
+      "generation_seconds": 2.445,
+      "truncated": false,
+      "decoding": "greedy",
+      "device": "cpu",
+      "live_inference": true,
+      "library_versions": {
+        "torch": "2.8.0+cpu",
+        "transformers": "4.57.1"
+      },
+      "output_constraint": null,
+      "reused_prefix_tokens": 0,
+      "completed_at": "2026-11-27T01:49:23.861491+00:00"
+    },
+    {
+      "job_id": "7f9f6c91548e4409b3369b42c4aaa003",
+      "kind": "vision",
+      "case": "spatial",
+      "prompt": "Where is the black vertical metal post relative to the tool in the foreground?",
+      "phase": "baseline",
+      "parent_id": null,
+      "requested_at": "2026-11-27T01:52:13.685564+00:00",
+      "comparison_ids": [],
+      "output": "The black vertical metal post is to the right of the tool in the foreground.",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "model_revision": "a7da5b986cb59b408707209984f360a5f4ad7e47",
+      "system_prompt": "",
+      "model_input": "Where is the black vertical metal post relative to the tool in the foreground?",
+      "image_sha256": "0c0e4365ce25ec9f22daf3bd4d95883bddd9782289ec17fdb7d2b7c4e8b280ff",
+      "image_preprocessing": {
+        "longest_edge": 512,
+        "image_splitting": false
+      },
+      "generated_tokens": 17,
+      "max_new_tokens": 80,
+      "generation_seconds": 3.972,
+      "truncated": false,
+      "decoding": "greedy",
+      "device": "cpu",
+      "live_inference": true,
+      "library_versions": {
+        "torch": "2.8.0+cpu",
+        "transformers": "4.57.1"
+      },
+      "output_constraint": null,
+      "reused_prefix_tokens": 0,
+      "completed_at": "2026-11-27T01:52:17.818111+00:00"
+    },
+    {
+      "job_id": "cbf55a158c4a4e87a677e5cf32b4f7fb",
+      "kind": "vision",
+      "case": "purpose",
+      "prompt": "A robot needs the correct tool for its task. Which object in this image should it pick up?",
+      "phase": "baseline",
+      "parent_id": null,
+      "requested_at": "2026-11-27T01:52:20.121343+00:00",
+      "comparison_ids": [],
+      "output": "The robot needs the correct tool for its task. The correct tool is a measuring tape.",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "model_revision": "a7da5b986cb59b408707209984f360a5f4ad7e47",
+      "system_prompt": "",
+      "model_input": "A robot needs the correct tool for its task. Which object in this image should it pick up?",
+      "image_sha256": "0c0e4365ce25ec9f22daf3bd4d95883bddd9782289ec17fdb7d2b7c4e8b280ff",
+      "image_preprocessing": {
+        "longest_edge": 512,
+        "image_splitting": false
+      },
+      "generated_tokens": 19,
+      "max_new_tokens": 80,
+      "generation_seconds": 4.166,
+      "truncated": false,
+      "decoding": "greedy",
+      "device": "cpu",
+      "live_inference": true,
+      "library_versions": {
+        "torch": "2.8.0+cpu",
+        "transformers": "4.57.1"
+      },
+      "output_constraint": null,
+      "reused_prefix_tokens": 0,
+      "completed_at": "2026-11-27T01:52:24.435766+00:00"
+    },
+    {
+      "job_id": "729d1e4941af47f899120ecbaad5268d",
+      "kind": "vision",
+      "case": "custom",
+      "prompt": "The tool in the foreground on the left side of the black vertical pole is not a tape measure. There is 2 sticks sticking out of it. What is this tool?",
+      "phase": "custom",
+      "parent_id": null,
+      "requested_at": "2026-11-27T02:02:32.553509+00:00",
+      "comparison_ids": [
+        "1a1cafb8deaa4b0cac352097acca1f5a",
+        "7f9f6c91548e4409b3369b42c4aaa003",
+        "cbf55a158c4a4e87a677e5cf32b4f7fb"
+      ],
+      "output": "Tape measure.",
+      "model": "HuggingFaceTB/SmolVLM-500M-Instruct",
+      "model_revision": "a7da5b986cb59b408707209984f360a5f4ad7e47",
+      "system_prompt": "",
+      "model_input": "The tool in the foreground on the left side of the black vertical pole is not a tape measure. There is 2 sticks sticking out of it. What is this tool?",
+      "image_sha256": "0c0e4365ce25ec9f22daf3bd4d95883bddd9782289ec17fdb7d2b7c4e8b280ff",
+      "image_preprocessing": {
+        "longest_edge": 512,
+        "image_splitting": false
+      },
+      "generated_tokens": 4,
+      "max_new_tokens": 80,
+      "generation_seconds": 2.333,
+      "truncated": false,
+      "decoding": "greedy",
+      "device": "cpu",
+      "live_inference": true,
+      "library_versions": {
+        "torch": "2.8.0+cpu",
+        "transformers": "4.57.1"
+      },
+      "output_constraint": null,
+      "reused_prefix_tokens": 0,
+      "completed_at": "2026-11-27T02:02:43.651116+00:00"
+    }
+  ],
+  "responses": {
+    "analysis": "I chose the identify task. My revised request did not provide a better answer. I told it that it is not a tape measure and gave some details that it might not have seen but it still thinks it is a tape measure."
+  },
+  "extra": {
+    "draft_signature": "5e55a9bf09bff4736b424326ffae64a6306ed15970cf3b1f045971f91416ecc3",
+    "draft_inputs": {
+      "responses": {
+        "m2_analysis": "I chose the identify task. My revised request did not provide a better answer. I told it that it is not a tape measure and gave some details that it might not have seen but it still thinks it is a tape measure."
+      },
+      "controls": {
+        "control_live_vision_runs": [
+          "1a1cafb8deaa4b0cac352097acca1f5a",
+          "7f9f6c91548e4409b3369b42c4aaa003",
+          "cbf55a158c4a4e87a677e5cf32b4f7fb",
+          "729d1e4941af47f899120ecbaad5268d"
+        ],
+        "control_live_vision_custom_prompt": "The tool in the foreground on the left side of the black vertical pole is not a tape measure. There is 2 sticks sticking out of it. What is this tool?"
+      },
+      "live_contract": "35d80cf2c4b2e1769697f222b16aa1e0913184ac2408d5a475d3fd58dc3b55a4"
+    },
+    "upstream_run": "647ef005765e4b109e408546c58ac4c0"
+  }
+}

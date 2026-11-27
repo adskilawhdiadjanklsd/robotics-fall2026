@@ -1,0 +1,10 @@
+{
+  "job_id": "86c5e0f8c773414c85abfe119cdee189",
+  "kind": "language",
+  "case": "ambiguous",
+  "prompt": "Go over there and inspect it.",
+  "phase": "baseline",
+  "parent_id": null,
+  "requested_at": "2026-11-27T01:41:22.659906+00:00",
+  "comparison_ids": []
+}

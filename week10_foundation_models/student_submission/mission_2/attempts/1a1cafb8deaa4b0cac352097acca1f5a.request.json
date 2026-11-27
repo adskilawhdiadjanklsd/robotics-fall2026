@@ -1,0 +1,10 @@
+{
+  "job_id": "1a1cafb8deaa4b0cac352097acca1f5a",
+  "kind": "vision",
+  "case": "identify",
+  "prompt": "What tool is lying in the foreground of this workbench?",
+  "phase": "baseline",
+  "parent_id": null,
+  "requested_at": "2026-11-27T01:49:12.860836+00:00",
+  "comparison_ids": []
+}

@@ -1,0 +1,29 @@
+{
+  "job_id": "9f3ed30865bc4d17829c82cf0be57aca",
+  "kind": "language",
+  "case": "custom",
+  "prompt": "You are a robot navigating a grid.\n\nYour starting position is (1,7). Your final destination is (11,1).\n\nCoordinates are (column,row).\n\nYou must complete the entire journey, following these directions in order:\n\nMove UP until you reach row 1.\nMove RIGHT until you reach column 6.\nMove DOWN until you reach row 7.\nMove RIGHT until you reach column 11.\nMove UP until you reach row 1.\n\nIMPORTANT:\n\nContinue navigating after completing each direction.\nDo not stop after completing just one movement.\nDo not return STOP while the destination has not been reached.\nColored objects are passable.\nGray walls are obstacles.\nOnly stop when your position is exactly (11,1).",
+  "phase": "custom",
+  "parent_id": null,
+  "requested_at": "2026-11-27T02:36:38.445335+00:00",
+  "comparison_ids": [
+    "6dae939faf524fd68508bc28afd6203b",
+    "ac0d848a56ae4a89afb9d4326f55a8d6",
+    "efceef60fe274df7b9e8ffb4d4495e27"
+  ],
+  "task": "robot",
+  "robot_state": {
+    "position": [
+      1,
+      7
+    ],
+    "step": 0,
+    "history": [],
+    "finished": false,
+    "goal_reached": false,
+    "first_goal_step": null,
+    "last_feedback": "No previous action.",
+    "last_decision": null
+  },
+  "simulator_contract": "8da30a943bd97ee39237aa05e8e6800fecdecbef3ce692d7d4e48f851679060f"
+}
