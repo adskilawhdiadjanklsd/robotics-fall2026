@@ -1,0 +1,13 @@
+{
+  "mission_1/controller.py": "56e312ca612be812144625991ec1eb3293f7651a17a58a91d3f404f0d1e260cb",
+  "mission_1/checks.json": "eb88bd01cc74dcabc113bbd8e760e3989063139103e6c43f8e0a6409597a4248",
+  "mission_1/ros_trial.json": "3ac1f754cd1196eeec1670d04aeaeae6b9c44c11a9e33973a022d3dbb183a96f",
+  "mission_1/guard_explanation.md": "f33c7871a6752cdbb776c3d3dfcbaed55f6a9ca3000b0c7bff1f8d2595d1493d",
+  "mission_2/voice_trials.json": "d3a620866cb559882de8c5599e88615836e11e6c3a718d74986f01593eca8741",
+  "mission_2/redesign.json": "bd9276c1134970dbb7b315c6ba5311583a99ea85357a5a4fb6168c232f7fb1ca",
+  "mission_2/retest.json": "921ffc6fe61e3ef4e2465ecf8aa53e5941ced7b455a184261f07d292f6862f05",
+  "mission_2/analysis.md": "b404dc385a40d014c6b5195fa62424d41b9dd53d83d43a22f7dd0094eb57462d",
+  "mission_3/mode_trials.json": "1128d09632ca17b67fe76d397c16e82e844324f3efec2f58b527739b05ce0bbc",
+  "technical_synthesis.md": "221a15af891912c9b62f9ead4f953e0e9012251a1aca740bbe2c3c1dbcfdce99",
+  "final_reflection.md": "5b617b32e83679bcdbcc4664497f67c342fab350c544a59cdc328e964032ad35"
+}

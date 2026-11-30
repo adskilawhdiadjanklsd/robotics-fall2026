@@ -1,0 +1,1 @@
+There is a guard from releasing the held object. It needs the phrase to be WAIT_READY and the event kind to be READY to release the object. It is in confirmed the corrected goal at the last event.

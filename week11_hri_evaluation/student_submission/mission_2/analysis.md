@@ -1,0 +1,1 @@
+It got the red cup request wrong but it did ask if I wanted the blue cup or red cup.
