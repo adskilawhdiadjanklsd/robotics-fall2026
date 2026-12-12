@@ -1,0 +1,1 @@
+This activity helped me realize that robotics and computing involve more than just writing code and making machines work. It is also important to think about how technology affects people and their safety. One thing that stood out to me was how an incorrect decision by a robot could put someone at risk. I learned that human safety should come before completing a task.
